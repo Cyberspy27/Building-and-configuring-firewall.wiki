@@ -1,5 +1,3 @@
-# BUILDING AND CONFIGURING A FIREWALL
-
 ## 1.  INTRODUCTION
 This documentation provides a comprehensive guide to building and configuring a firewall on an Ubuntu system. Firewalls are crucial for securing servers and personal computers by controlling incoming and outgoing network traffic. It acts as a barrier between a trusted internal network and untrusted external networks. Firewalls can be configured to allow or deny traffic based on factors like IP addresses, port numbers, or protocols.
 
