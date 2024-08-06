@@ -23,9 +23,8 @@ UFW is installed by default on Ubuntu.
 Now we will enable the UFW by the following command:
 * `sudo ufw enable`
 
-5.2 Allowing and Denying Services
-Here we will either allow or deny services using UFW commands:
-We have allowed services like SSH, HTTP, HTTPS, TCP port 8080 and TCP ports that range from 1000 to 2000.
+### 5.2 Allowing and Denying Services
+Here we will either allow or deny services using UFW commands. We have allowed services like SSH, HTTP, HTTPS, TCP port 8080 and TCP ports that range from 1000 to 2000.
 
 * `sudo ufw allow ssh`
 * `sudo ufw allow http`
